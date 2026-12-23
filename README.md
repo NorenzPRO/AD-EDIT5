@@ -27,8 +27,10 @@ AIが仕様を理解するための技術情報を一般公開することで、
 
 - [AD-EDIT5 公式サイト](https://adedit.net/)
 - [最新版ダウンロード](https://adedit.net/download/)
-- [GitHub Releases](https://github.com/NorenzPRO/AD-EDIT5/releases)
+- [GitHubの最新リリース](https://github.com/NorenzPRO/AD-EDIT5/releases/latest)
 - [セットアップガイド](https://adedit.net/setup/)
+
+新規設置には、最新リリースの **Assets** にある `*.pack.zip` をダウンロードしてください。GitHubが自動生成する **Source code (zip / tar.gz)** は、このリポジトリのスナップショットで、設置用パッケージではありません。
 
 ## 技術仕様書
 
@@ -37,7 +39,7 @@ AD-EDIT5の公開技術仕様書は、公式サイトで随時更新していま
 - [公式技術仕様書一覧（最新版）](https://adedit.net/docs/)
 - [GitHub 技術仕様書ガイド](docs/README.md)
 
-v5.1.0の配布パッケージには、公開技術仕様書33ファイル（Markdown形式）が `/docs/` に同梱されています。
+配布パッケージの `docs/` フォルダには、そのリリースに対応する技術仕様書（Markdown形式）が同梱されています。
 
 最新仕様は公式サイトを参照してください。
 
@@ -70,6 +72,8 @@ Human review and testing remain essential.
 **Documentation:** https://adedit.net/docs/
 
 **Download:** https://adedit.net/download/
+
+For a new installation, open the [latest GitHub release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) and download the `*.pack.zip` file under **Assets**. GitHub's **Source code (zip / tar.gz)** archives are snapshots of this repository, not installation packages.
 
 ## Support / サポートについて
 
