@@ -38,11 +38,10 @@ ChatGPT、Codex、ClaudeなどのAI開発支援ツールに仕様書を参照さ
 
 ### 配布パッケージに含まれる仕様書
 
-AD-EDIT5 v5.1.0の配布パッケージ `adedit5.1.0.pack.zip` には、`/docs/` フォルダに公開技術仕様書33ファイル（Markdown形式）が同梱されています。
+そのリリースに対応する技術仕様書（Markdown形式）は、設置用パッケージの `docs/` フォルダに同梱されています。
 
-これらはv5.1.0リリース時点の仕様書です。
+新規設置には、[GitHubの最新リリース](https://github.com/NorenzPRO/AD-EDIT5/releases/latest)の **Assets** にある `*.pack.zip` をダウンロードしてください。GitHubが自動生成する **Source code (zip / tar.gz)** は、このリポジトリのスナップショットで、設置用パッケージではありません。
 
-- [GitHub Releases（v5.1.0）](https://github.com/NorenzPRO/AD-EDIT5/releases/tag/v5.1.0)
 - [公式ダウンロードページ](https://adedit.net/download/)
 
 ---
@@ -53,4 +52,6 @@ AD-EDIT5 provides publicly available technical documentation in Markdown format,
 
 The documentation is intended not only for human developers but also as a reference for AI coding assistants.
 
-By providing these documents to AI tools such as
+For the current specifications, see the [official technical documentation](https://adedit.net/docs/). To read the specifications for a particular release, use the Markdown files in the installation package's `docs/` directory.
+
+For a new installation, open the [latest GitHub release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) and download the `*.pack.zip` file under **Assets**. GitHub's **Source code (zip / tar.gz)** archives are snapshots of this repository, not installation packages.
