@@ -1,5 +1,9 @@
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/3856261c-a095-4f83-904e-7a7180750d7d" alt="AD-EDIT5" width="450" height="150">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/3ac8a07b-806d-41e9-bd9b-e843f71e37ea">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/3856261c-a095-4f83-904e-7a7180750d7d">
+    <img src="https://github.com/user-attachments/assets/3856261c-a095-4f83-904e-7a7180750d7d" alt="AD-EDIT5" width="450" height="150">
+  </picture>
 </p>
 
 # AD-EDIT5
