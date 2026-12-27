@@ -12,6 +12,13 @@ AD-EDIT5 is a lightweight, open-source **hybrid CMS** from Okinawa, Japan. It ru
 
 > Access to the official website is partially restricted from outside Japan. Some pages may be unavailable. The [feature guide](./docs/features.md) includes screenshots hosted on GitHub.
 
+## Official manual and manga
+
+| Operations manual | Ademi’s manga |
+| :---: | :---: |
+| [<img src="./docs/covers/manual-en.jpg" width="110" alt="AD-EDIT5 Operations Manual cover">](https://adedit.net/docs/file/ae5manual-en.pdf) | [<img src="./docs/covers/manga-en.jpg" width="110" alt="Ademi’s Web Design Adventures cover">](https://adedit.net/ademiweb/?lang=en) |
+| [PDF](https://adedit.net/docs/file/ae5manual-en.pdf) · [PowerPoint](https://adedit.net/docs/file/ae5manual-en.pptx) | [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en) |
+
 ## What can you build?
 
 - **Company website** — Keep your HTML and CSS. Make just the news section editable with Server Side Includes (SSI), or manage the entire site.
@@ -24,7 +31,7 @@ Choose English, Japanese, Simplified Chinese, Traditional Chinese or Korean at s
 
 [![AD-EDIT5 admin dashboard shown in Japanese](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)](./docs/features.md#admin-interface)
 
-[Explore the read-only flower shop demo](./docs/features.md#try-the-flower-shop-demo) · [See all five editors](./docs/features.md#five-editors) · [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en)
+[Explore the read-only flower shop demo](./docs/features.md#try-the-flower-shop-demo) · [See all five editors](./docs/features.md#five-editors)
 
 ## Editing and administration
 

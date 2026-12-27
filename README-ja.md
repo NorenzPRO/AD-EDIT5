@@ -12,6 +12,13 @@ AD-EDIT5は、沖縄で生まれたオープンソースの**国産軽量ハイ�
 
 > 公式サイトは、日本国外からのアクセスを一部制限しています。表示できない場合がありますのでご了承ください。[機能ガイドの画面例](./docs/features-ja.md)はGitHub上でご覧いただけます。
 
+## 公式マニュアルと解説マンガ
+
+| 運用マニュアル | 解説マンガ |
+| :---: | :---: |
+| [<img src="./docs/covers/manual-ja.jpg" width="110" alt="AD-EDIT5運用マニュアルの表紙">](https://adedit.net/docs/file/ae5manual.pdf) | [<img src="./docs/covers/manga-ja.jpg" width="110" alt="アデミのウェブ制作奮闘記の表紙">](https://adedit.net/ademiweb/?lang=ja) |
+| [PDF](https://adedit.net/docs/file/ae5manual.pdf) · [PowerPoint](https://adedit.net/docs/file/ae5manual.pptx) | [マンガを読む](https://adedit.net/ademiweb/?lang=ja) · [PDF](https://adedit.net/docs/file/ademiweb.pdf) |
+
 ## こんなサイトに使えます
 
 - **企業サイト** — 既存のHTML・CSSを活かし、SSIで「お知らせ」だけを更新できるようにします。サイト全体の構築にも使えます。
@@ -24,7 +31,7 @@ AD-EDIT5は、沖縄で生まれたオープンソースの**国産軽量ハイ�
 
 [![AD-EDIT5の管理画面全体](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)](./docs/features-ja.md#管理画面)
 
-[花日和の見学用デモを試す](./docs/features-ja.md#花日和のデモで確かめる) · [5つのエディタを画面で見る](./docs/features-ja.md#5つのエディタ) · [マンガ『アデミのウェブ制作奮闘記』を読む](https://adedit.net/ademiweb/?lang=ja)
+[花日和の見学用デモを試す](./docs/features-ja.md#花日和のデモで確かめる) · [5つのエディタを画面で見る](./docs/features-ja.md#5つのエディタ)
 
 ## 記事の編集とサイトの管理
 
