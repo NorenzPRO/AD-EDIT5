@@ -36,16 +36,24 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 2. Check **管理フォルダ名** (admin folder). The default is `cmsPanel`. If you choose a different name, use letters, digits, hyphens or underscores without slashes.
 3. If you plan to send email or resize images, check the paths under **sendmailのパス** and **convertのパス** against your host’s documentation.
 
+<img src="https://github.com/user-attachments/assets/ff9b535f-b3bb-4af4-88e1-1519584a145f" width="750" alt="Full Japanese installer for a new installation. The three permission checks appear near the top, and the security key field and Start setup button are at the bottom.">
+
+*Figure 1. New installation. Check all three status messages near the top. The permission values and server paths shown here are examples.*
+
 ### Where do I find the setup security key?
 
 1. On your computer, open the same `setup.cgi` you uploaded in a text editor. You can read the key without editing the file.
 2. Find `$pass` on **line 19 in v5.2.0**. If the line number differs, search for `★セキュリティーキー` and look on the next line. Copy **only the text between the quotes** to the right of `$pass`. Leave out the quotes and the trailing semicolon.
+
+   <img src="https://github.com/user-attachments/assets/9cfdf820-5f34-4ef3-b2ad-34ab280be738" width="760" alt="setup.cgi v5.2.0 open in TeraPad. Line 18 labels the setup security key and line 19 assigns the quoted value to $pass.">
+
+   *Figure 2. In your own copy of `setup.cgi`, copy the text between the quotes on line 19.*
+
 3. Return to your browser. Paste the key into **セキュリティーキー** (setup security key) near the bottom of the installer. This key is separate from the administrator password.
+
+   If the installer displays **管理画面のログインパスワードを入力してください**, it has found existing administrator information and expects the current administrator password. If you intended a fresh installation, stop here and check that the installation URL points to the empty directory you prepared.
+
 4. Select **セットアップ開始** (Start setup) **once** and wait for the completion page.
-
-<img src="https://github.com/user-attachments/assets/14be65a5-43bc-40c3-b4db-a8600932fb55" width="554" alt="The installer shows HTML動作OK, CGI動作OK and READ動作OK. The local setup.cgi file shows $pass on line 19 with the value hidden. The empty セキュリティーキー field appears above セットアップ開始 (Start setup).">
-
-*Figure 1. Check all three OK messages, then copy the key from your own file into the highlighted field. The middle of the installer is omitted.*
 
 ## 4. Sign in and finish setup
 
@@ -63,14 +71,14 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 
 ## 5. Save system settings and verify
 
-Before editing any content, apply the executable permissions to the CGI scripts in each content directory.
+Before opening **Edit** or **Config** for any content, save the system settings once to apply executable permissions to the CGI scripts in each content directory.
 
 1. Open **System settings** in the left menu.
 2. Leave all values unchanged. Scroll down to **Save system settings** beside **Reset** and select it **once**. Wait for the settings page to return. Skip the separate **System update** section, which installs software updates.
 
 <img src="https://github.com/user-attachments/assets/84c04fe6-2dca-41ea-9d33-2fcb111526d7" width="394" alt="English System settings heading and the Save system settings button immediately to the left of Reset">
 
-*Figure 2. On first sign-in, select Save system settings once without changing any values.*
+*Figure 3. On first sign-in, select Save system settings once without changing any values.*
 
 Under **Contents**, find **/info/** (お知らせ, News) and select **Edit**. When **Article editor** opens with the **New article** form, setup is complete. You can leave without saving or publishing a test article.
 
