@@ -24,7 +24,7 @@ AD-EDIT5は、沖縄で生まれたオープンソースの**国産軽量ハイ�
 
 [![AD-EDIT5の管理画面全体](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)](./docs/features-ja.md#管理画面)
 
-[花日和の見学用デモを試す](./docs/features-ja.md#花日和のデモで確かめる) · [5つのエディタを画面で見る](./docs/features-ja.md#5つのエディタ)
+[花日和の見学用デモを試す](./docs/features-ja.md#花日和のデモで確かめる) · [5つのエディタを画面で見る](./docs/features-ja.md#5つのエディタ) · [マンガ『アデミのウェブ制作奮闘記』を読む](https://adedit.net/ademiweb/?lang=ja)
 
 ## 記事の編集とサイトの管理
 
