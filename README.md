@@ -4,7 +4,7 @@
 
 AD-EDIT5 is a lightweight, open-source **hybrid CMS** from Okinawa, Japan. It runs on Perl CGI and stores content in flat files, mainly TSV. No database is required.
 
-[Download the release package](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Feature guide and screenshots](./docs/features.md) · [Try the demo](https://adedit.net/demo/) · [Official website](https://adedit.net/)
+[Download the release package](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Feature guide and screenshots](./docs/features.md) · [FAQ](./docs/faq.md) · [Try the demo](https://adedit.net/demo/) · [Official website](https://adedit.net/)
 
 > Access to the official website is partially restricted from outside Japan. Some pages may be unavailable. The [feature guide](./docs/features.md) includes screenshots hosted on GitHub.
 
