@@ -2,82 +2,61 @@
 
 **English** · [日本語](./README-ja.md)
 
-AD-EDIT5 is a lightweight, open-source hybrid CMS built with Perl CGI. Keep your existing HTML and CSS. Let editors update just the sections you choose, and publish the same content as web pages and JSON. AD-EDIT5 stores content in files and requires no database.
+AD-EDIT5 is a lightweight, open-source **hybrid CMS** from Okinawa, Japan. It runs on Perl CGI and stores content in flat files, mainly TSV. No database is required.
 
-[Try the demo](https://adedit.net/demo/) · [Download](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Latest news](https://adedit.net/info/) · [Official website](https://adedit.net/)
+[Download the release package](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Feature guide and screenshots](./docs/features.md) · [Try the demo](https://adedit.net/demo/) · [Official website](https://adedit.net/)
 
-> Access to the official website is partially restricted from outside Japan. Some pages may be unavailable.
->
-> The official website, [development blog on Qiita](https://qiita.com/NorenzPRO), and [@adedit on X](https://x.com/adedit) are primarily in Japanese. To read them in your language, open a page in your browser and choose **Translate** from the browser menu.
+> Access to the official website is partially restricted from outside Japan. Some pages may be unavailable. The [feature guide](./docs/features.md) includes screenshots hosted on GitHub.
 
-## Try the v5.2 admin interface
+## What can you build?
 
-Choose **English, Japanese, Simplified Chinese, Traditional Chinese, or Korean** at sign-in. After signing in, you can switch between light and dark modes at any time. Changing the interface language leaves the site's content in its original language.
+- **Company website** — Keep your HTML and CSS. Make just the news section editable with Server Side Includes (SSI), or manage the entire site.
+- **Product catalog** — Publish a web page and a separate feed from one entry. The [two views](./docs/features.md#hybrid-publishing) can use different fields and formats, including HTML, JSON, CSV and XML.
+- **Event site** — Schedule a registration notice independently of the rest of the page. Pass the selected session from the event listing to a sign-up form.
 
-1. Open the [Hanabiyori demo login](https://hanabiyori.adedit.net/cmsPanel/). Choose **English** under **Language** and click **見学用にログイン** (Enter demo).
-2. Open [the flower shop website](https://hanabiyori.adedit.net/) in another tab and select **旬花** (Seasonal Flowers).
-3. Find the same section in the admin interface. Compare the fields for a flower’s photo and description with the published page.
+## The v5.2 admin interface
 
-The demo lets you explore the editing screens. Saving, deleting, uploading files, and sending email are disabled. Please use sample data only.
+Choose English, Japanese, Simplified Chinese, Traditional Chinese or Korean at sign-in. Switch between light and dark modes at any time after signing in. The language setting affects the interface only.
 
-## How hybrid publishing works
+[![AD-EDIT5 admin dashboard shown in Japanese](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)](./docs/features.md#admin-interface)
 
-You can start by making just the news section of an existing site editable. For projects that also need a data feed, AD-EDIT5 lets you design two views of the same entry.
+[Explore the read-only flower shop demo](./docs/features.md#try-the-flower-shop-demo) · [See all five editors](./docs/features.md#five-editors)
 
-| View | Example for a flower shop |
+## Editing and administration
+
+| Built-in editor | Use it for |
 | --- | --- |
-| Primary view | Render the flower’s name, photo, and care instructions on a web page using your HTML template. |
-| Secondary view | Send the name and photo URL as JSON to an in-store display. |
+| Page (`pgedit`) | Scheduled content blocks and news articles |
+| HTML (`htedit`) | Standalone pages with visual and HTML editing |
+| Custom (`tmpedit`) | Structured records such as products, portfolios and FAQs |
+| Form (`mail`) | Inquiries and registrations |
+| Newsletter (`mag`) | Drafts, mailing lists and delivery |
 
-The florist updates the entry once. You decide which fields each view includes and how to format them.
-
-## Five built-in editors
-
-| Editor | What you can do |
-| --- | --- |
-| Page (`pgedit`) | Arrange content blocks on a page or publish a news list with individual articles. |
-| HTML (`htedit`) | Manage multiple pages in one folder and switch between visual and HTML editing. |
-| Custom (`tmpedit`) | Define fields and templates for a product catalog, portfolio, or FAQ. |
-| Form (`mail`) | Build contact and registration forms. Connect a form to an event listing so visitors can sign up. |
-| Newsletter (`mag`) | Draft newsletters, manage mailing and suppression lists, and check recipients before sending. |
-
-In v5.2, the custom editor lets you select a range of article numbers for each view. For example, you can show the full catalog on the website and send only a selected range to a display.
-
-[Explore the editors with screenshots](https://adedit.net/functions/)
+The [five site management tools](./docs/features.md#five-site-management-tools) cover content folders, menus, skins, system settings and user accounts. You can [let staff edit news](./docs/features.md#access-control) while keeping the site configuration with the web team.
 
 ## Install or update
 
-**New installation**
+1. Check for Perl 5.8 or later, CGI execution, configurable file permissions and SSI. Email delivery uses `sendmail`. Image resizing uses ImageMagick’s `convert`.
+2. Under **Assets** in the [latest release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest), download the **`.pack.zip`** file. The automatic **Source code** archives do not include the installer.
+3. Unzip locally. Follow the [setup guide (Japanese)](https://adedit.net/setup/) to upload `setup.cgi` and `adedit5.tar`, set permissions and run the installer.
+4. Remove both setup files from the server. Change the initial admin password and save the system settings once before editing.
 
-1. Check that your host supports Perl 5.8 or later, CGI execution, configurable file permissions, and Server Side Includes (SSI). Email delivery uses `sendmail`. Image resizing uses ImageMagick’s `convert`.
-2. Open the [latest GitHub release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest). Under **Assets**, download the file ending in `.pack.zip` (for example, `adedit5.2.0.pack.zip`). GitHub’s automatic **Source code** archives contain only the repository files. The installer is in the release package.
-3. Unzip the package locally. Follow the [illustrated setup guide (Japanese)](https://adedit.net/setup/) to upload `setup.cgi` and `adedit5.tar`, set permissions, and run the installer.
-4. After installation, remove both setup files from the server. Change the initial admin password and save the system settings once before you start editing.
+Already running v5? [Back up the site](./docs/features.md#backups-and-migration) before using the [official updater](https://adedit.net/download/). You can also use a full backup to restore the site or move it to another server.
 
-**Existing v5 site**
+## Documentation and AI assistance
 
-Back up the site first. Use the updater on the [official download page (Japanese)](https://adedit.net/download/).
+Start with the [technical documentation](./docs/README.md). Each release package includes matching Markdown specifications in `docs/`. Use them with ChatGPT/Codex or Claude Code to adapt a skin or check the result in a browser. You choose the AI tool and review the changes before publishing.
 
-## Develop with AI assistance
-
-Each release includes matching Markdown specifications in `docs/`. Give the relevant files to a coding assistant such as ChatGPT/Codex or Claude Code. For example, try this with a copy of your site:
-
-> Read the bundled specifications and inspect my homepage. Show me how to make only the news section editable while keeping the current HTML classes and CSS. List the files you would change before editing anything.
-
-AD-EDIT5 has no built-in generative AI. You choose the tool and review and test its changes before deployment.
-
-[Latest specifications](https://adedit.net/docs/) · [Documentation guide](./docs/README.md) · [AI workflow guide](https://adedit.net/ai-guide/)
+[Example prompt](./docs/features.md#ai-assistance) · [Latest specifications](https://adedit.net/docs/) · [AI workflow guide](https://adedit.net/ai-guide/)
 
 ## News and development
 
-- [Official announcements](https://adedit.net/info/) — releases, security updates, and project news.
-- [NorenzPRO on Qiita](https://qiita.com/NorenzPRO) — tutorials, development stories, and examples of building sites with AI.
-- [@adedit on X](https://x.com/adedit) — short updates and links to new articles.
+[Official announcements](https://adedit.net/info/) · [NorenzPRO on Qiita](https://qiita.com/NorenzPRO) · [@adedit on X](https://x.com/adedit)
 
-## Repository and license
+The official site, development blog and social posts are primarily in Japanese. Use your browser’s **Translate** option to read them in your language.
 
-NorenzPRO uses this repository to publish documentation and release announcements. We do not handle support requests or bug reports through GitHub.
+## License and support
 
-AD-EDIT5 is released under the [MIT License](./LICENSE). Bundled third-party components retain their respective licenses.
+The core is available under the [MIT License](./LICENSE), including commercial use and OEM distribution. Bundled third-party components retain their own licenses.
 
-Developed by **NorenzPRO Ltd.** in Okinawa, Japan.
+**NorenzPRO Ltd.** publishes releases and documentation here. We do not handle support requests or bug reports through GitHub.
