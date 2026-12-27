@@ -21,7 +21,7 @@ Updating an existing site and restoring a backup follow separate procedures. Use
 
 Give `setup.cgi` execute permission as directed by your host. Open its URL in your browser, for example `https://example.com/setup.cgi`. Include the installation directory in the URL if you used a subdirectory.
 
-The installer is in Japanese. Check the three permission fields separately. Use your host’s requirements for each one. The numbers in Figure 1 are specific to the test environment.
+The installer is in Japanese. Check the three permission fields separately. Use your host’s requirements for each one. The numbers in Figure 1 are examples only.
 
 | Installer label | What to check |
 | --- | --- |
@@ -29,14 +29,16 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 | 実行ファイル | Executable files. The server must be able to run the CGI scripts. |
 | ログファイル | Log files. The CGI process must be able to write to them. |
 
+**Continue only when all three checks pass.** Look just below the permission fields for `HTML動作OK`, `CGI動作OK` and `READ動作OK`. Each `動作OK` means the check passed. If any box is blank or shows an error, confirm the directory and file permissions with your hosting provider before starting setup.
+
 1. Under **設置URL(管理URL)**, check the admin host and installation path. Under **公開URL**, enter the public host and path, or leave the fields blank if both URLs are the same.
 2. Check **管理フォルダ名** (admin folder). The default is `cmsPanel`. If you choose a different name, use letters, digits, hyphens or underscores without slashes.
 3. Open the **local copy** of `setup.cgi` in a text editor. Find `セキュリティーキー` near the top. Copy the value assigned to `$pass` without the quotation marks and enter it in **セキュリティーキー** (setup security key) in the browser.
 4. Select **セットアップ開始** (Start setup) once. Wait for the completion page.
 
-<img src="https://github.com/user-attachments/assets/5c19ecea-6c89-4754-b835-d893d927408c" width="554" alt="Japanese installer showing the directory, executable and log permission selectors above the empty security key field and Start setup button">
+<img src="https://github.com/user-attachments/assets/0c0345d7-e74e-42d1-bbab-c4ad9aa9de5c" width="554" alt="Japanese installer with all three checks passing (HTML動作OK, CGI動作OK, READ動作OK), the empty security key field and the Start setup button">
 
-*Figure 1. Check all three permissions, then enter the setup security key.*
+*Figure 1. All three checks in the green outline show 動作OK. Use the permission values your host specifies.*
 
 ## 4. Sign in and finish setup
 
