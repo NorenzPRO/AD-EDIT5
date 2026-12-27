@@ -1,6 +1,6 @@
 # AD-EDIT5 v5.2 Technical Documentation
 
-**English** · [日本語](#日本語) · [AD-EDIT5 overview](../README.md) · [Feature guide and screenshots](./features.md) · [FAQ](./faq.md)
+**English** · [日本語](#日本語) · [AD-EDIT5 overview](../README.md) · [Feature guide and screenshots](./features.md) · [FAQ](./faq.md) · [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en)
 
 ## Which specifications should I use?
 
@@ -46,7 +46,7 @@ For example, if your local site is in `site/`, try this prompt:
 
 ## 日本語
 
-[English](#ad-edit5-v52-technical-documentation) · [AD-EDIT5の概要](../README-ja.md) · [画面で見る機能と運用例](./features-ja.md) · [よくあるご質問（FAQ）](https://adedit.net/faq/)
+[English](#ad-edit5-v52-technical-documentation) · [AD-EDIT5の概要](../README-ja.md) · [画面で見る機能と運用例](./features-ja.md) · [よくあるご質問（FAQ）](https://adedit.net/faq/) · [マンガ『アデミのウェブ制作奮闘記』を読む](https://adedit.net/ademiweb/?lang=ja)
 
 ### どの仕様書を参照する？
 
