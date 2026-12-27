@@ -24,7 +24,7 @@ Choose English, Japanese, Simplified Chinese, Traditional Chinese or Korean at s
 
 [![AD-EDIT5 admin dashboard shown in Japanese](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)](./docs/features.md#admin-interface)
 
-[Explore the read-only flower shop demo](./docs/features.md#try-the-flower-shop-demo) · [See all five editors](./docs/features.md#five-editors)
+[Explore the read-only flower shop demo](./docs/features.md#try-the-flower-shop-demo) · [See all five editors](./docs/features.md#five-editors) · [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en)
 
 ## Editing and administration
 
