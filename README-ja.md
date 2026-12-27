@@ -4,7 +4,7 @@
 
 AD-EDIT5は、沖縄で生まれたオープンソースの**国産軽量ハイブリッドCMS**です。Perl CGIで動作し、コンテンツはTSV（タブ区切り）を中心としたテキストファイルで管理します。データベースは不要です。
 
-[配布パッケージをダウンロード](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [画面で見る機能と運用例](./docs/features-ja.md) · [デモを試す](https://adedit.net/demo/) · [公式サイト](https://adedit.net/)
+[配布パッケージをダウンロード](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [画面で見る機能と運用例](./docs/features-ja.md) · [よくあるご質問（FAQ）](https://adedit.net/faq/) · [デモを試す](https://adedit.net/demo/) · [公式サイト](https://adedit.net/)
 
 > 公式サイトは、日本国外からのアクセスを一部制限しています。表示できない場合がありますのでご了承ください。[機能ガイドの画面例](./docs/features-ja.md)はGitHub上でご覧いただけます。
 
