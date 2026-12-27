@@ -9,7 +9,7 @@ Updating an existing site and restoring a backup follow separate procedures. Use
 - Choose an **empty web directory** that you can access over HTTPS and SFTP. You must be able to change permissions. The CGI process must be able to create files and directories there. Restrict access to the installation while you work.
 - Confirm that your host supports **Perl 5.8 or later**, CGI execution in this directory and the **tar** command. The v5.2.0 installer uses the Perl modules `CGI` and `CGI::Carp`. The admin tools also use `LWP::Simple`. Ask your host to check these if necessary.
 - Enable **Server Side Includes (SSI)** for the standard skin. Email delivery uses **sendmail**. Image resizing uses **ImageMagick** (`convert`).
-- Have the **initial administrator username and password** for your release ready. The v5.2.0 package guide does not list these credentials. If you do not have them, obtain them privately from your project lead or the release provider before you begin. The installer’s security key is different from the administrator password.
+- Keep the admin panel private from the start. [Step 4](#4-sign-in-and-finish-setup) lists the public defaults and explains how to change the password.
 
 ## 2. Download and upload two files
 
@@ -40,10 +40,17 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 
 ## 4. Sign in and finish setup
 
+> [!WARNING]
+> **Change the default password immediately after your first sign-in.** The v5.2.0 credentials below are public. Anyone who can reach the admin panel can sign in while these defaults are active. Keep access restricted until you have changed the password and verified that the new one works.
+
 1. Select **管理画面へ進む** (Open the admin panel) on the completion page. Bookmark the actual sign-in URL. For the default folder at the site root, it ends in `/cmsPanel/index.cgi`. Your folder name may differ.
 2. Once installation has completed, remove both `setup.cgi` and `adedit5.tar` from the server using SFTP. Keep your local package.
-3. On the sign-in page, select **English** under **Language**. Enter the initial administrator credentials in **Username** and **Password**, then select **Sign in**.
-4. Open **User settings**. Under **Registered users**, select **Edit user** for the initial administrator. Enter a new, unique password in **New password** and select **Save changes**. Store the password securely.
+3. On the sign-in page, select **English** under **Language**. For a fresh installation of **v5.2.0**, enter the following defaults and select **Sign in**. The setup security key from step 3 is for the installer only.
+
+   - **Username** — `adminuser`
+   - **Password** — `password`
+
+4. Open **User settings**. Under **Registered users**, select **Edit user** for the initial administrator. Enter a new, unique password in **New password** and select **Save changes**. Store the new password securely. Sign out and sign back in with it before lifting any access restrictions.
 
 ## 5. Save system settings and verify
 
