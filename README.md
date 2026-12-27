@@ -1,94 +1,81 @@
 # AD-EDIT5
 
-**Perl CGI製の軽量オープンソースCMS — AIとの協働によるWeb開発を支援**
+**English** · [日本語](./README-ja.md)
 
-AD-EDIT5は、有限会社のれんずプロ（NorenzPRO）が開発・公開している、Perl CGIベースのオープンソースCMSです。
+AD-EDIT5 is a lightweight, open-source hybrid CMS built with Perl CGI. Keep your existing HTML and CSS. Let editors update just the sections you choose, and publish the same content as web pages and JSON. AD-EDIT5 stores content in files and requires no database.
 
-HTML・CSSによる自由なサイト設計と、CMSによるコンテンツ管理を両立したハイブリッドCMSです。
+[Try the demo](https://adedit.net/demo/) · [Download](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Latest news](https://adedit.net/info/) · [Official website](https://adedit.net/)
 
-## AIを活用した開発・カスタマイズ
+> The official website, [development blog on Qiita](https://qiita.com/NorenzPRO), and [@adedit on X](https://x.com/adedit) are primarily in Japanese. To read them in your language, open a page in your browser and choose **Translate** from the browser menu.
 
-AD-EDIT5では、AIによる開発支援を想定し、CMSの構造や動作、設定方法などをMarkdown形式の技術仕様書として整備・公開しています。
+## Try the v5.2 admin interface
 
-これらの仕様書をChatGPT、Codex、ClaudeなどのAI開発支援ツールに参照させることで、人間が自然言語で指示を出し、AIと協働しながらWebサイトの構築やCMSのカスタマイズ、保守作業などを進められるようにすることを目指しています。
+Choose **English, Japanese, Simplified Chinese, Traditional Chinese, or Korean** at sign-in. After signing in, you can switch between light and dark modes at any time. Changing the interface language leaves the site's content in its original language.
 
-**基本的な考え方**
+1. Open the [Hanabiyori demo login](https://hanabiyori.adedit.net/cmsPanel/). Choose **English** under **Language** and click **見学用にログイン** (Enter demo).
+2. Open [the flower shop website](https://hanabiyori.adedit.net/) in another tab and select **旬花** (Seasonal Flowers).
+3. Find the same section in the admin interface. Compare the fields for a flower’s photo and description with the published page.
 
-- 人間が開発方針や作業内容を指示する
-- AIが技術仕様書を参照し、CMSの構造や仕様を理解する
-- AIが仕様に基づいてコードの作成・修正を支援する
-- 人間が変更内容を確認・検証する
+The demo lets you explore the editing screens. Saving, deleting, uploading files, and sending email are disabled. Please use sample data only.
 
-AIが仕様を理解するための技術情報を一般公開することで、特定のAIサービスに依存しない開発環境を目指しています。
+## How hybrid publishing works
 
-※ AD-EDIT5自体に生成AIが組み込まれているわけではありません。外部のAI開発支援ツールとの協働を想定した設計・ドキュメント公開方針です。
+You can start by making just the news section of an existing site editable. For projects that also need a data feed, AD-EDIT5 lets you design two views of the same entry.
 
-## 公式サイト・ダウンロード
+| View | Example for a flower shop |
+| --- | --- |
+| Primary view | Render the flower’s name, photo, and care instructions on a web page using your HTML template. |
+| Secondary view | Send the name and photo URL as JSON to an in-store display. |
 
-- [AD-EDIT5 公式サイト](https://adedit.net/)
-- [最新版ダウンロード](https://adedit.net/download/)
-- [GitHubの最新リリース](https://github.com/NorenzPRO/AD-EDIT5/releases/latest)
-- [セットアップガイド](https://adedit.net/setup/)
+The florist updates the entry once. You decide which fields each view includes and how to format them.
 
-新規設置には、最新リリースの **Assets** にある `*.pack.zip` をダウンロードしてください。GitHubが自動生成する **Source code (zip / tar.gz)** は、このリポジトリのスナップショットで、設置用パッケージではありません。
+## Five built-in editors
 
-## 技術仕様書
+| Editor | What you can do |
+| --- | --- |
+| Page (`pgedit`) | Arrange content blocks on a page or publish a news list with individual articles. |
+| HTML (`htedit`) | Manage multiple pages in one folder and switch between visual and HTML editing. |
+| Custom (`tmpedit`) | Define fields and templates for a product catalog, portfolio, or FAQ. |
+| Form (`mail`) | Build contact and registration forms. Connect a form to an event listing so visitors can sign up. |
+| Newsletter (`mag`) | Draft newsletters, manage mailing and suppression lists, and check recipients before sending. |
 
-AD-EDIT5の公開技術仕様書は、公式サイトで随時更新しています。
+In v5.2, the custom editor lets you select a range of article numbers for each view. For example, you can show the full catalog on the website and send only a selected range to a display.
 
-- [公式技術仕様書一覧（最新版）](https://adedit.net/docs/)
-- [GitHub 技術仕様書ガイド](docs/README.md)
+[Explore the editors with screenshots](https://adedit.net/functions/)
 
-配布パッケージの `docs/` フォルダには、そのリリースに対応する技術仕様書（Markdown形式）が同梱されています。
+## Install or update
 
-最新仕様は公式サイトを参照してください。
+**New installation**
 
-## 開発背景・技術記事
+1. Check that your host supports Perl 5.8 or later, CGI execution, configurable file permissions, and Server Side Includes (SSI). Email delivery uses `sendmail`. Image resizing uses ImageMagick’s `convert`.
+2. Open the [latest GitHub release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest). Under **Assets**, download the file ending in `.pack.zip` (for example, `adedit5.2.0.pack.zip`). GitHub’s automatic **Source code** archives contain only the repository files. The installer is in the release package.
+3. Unzip the package locally. Follow the [illustrated setup guide (Japanese)](https://adedit.net/setup/) to upload `setup.cgi` and `adedit5.tar`, set permissions, and run the installer.
+4. After installation, remove both setup files from the server. Change the initial admin password and save the system settings once before you start editing.
 
-AD-EDITの誕生からAD-EDIT5への再設計まで、約20年間の開発の歩みと設計思想をQiitaで紹介しています。
+**Existing v5 site**
 
-- [ガラケー時代に生まれたPerl CGI製CMSを、AIエージェント時代に再設計した話【AD-EDIT5】](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5)
+Back up the site first. Use the updater on the [official download page (Japanese)](https://adedit.net/download/).
 
----
+## Develop with AI assistance
 
-## About AD-EDIT5
+Each release includes matching Markdown specifications in `docs/`. Give the relevant files to a coding assistant such as ChatGPT/Codex or Claude Code. For example, try this with a copy of your site:
 
-**Lightweight Open-Source Hybrid CMS with AI-Readable Technical Documentation**
+> Read the bundled specifications and inspect my homepage. Show me how to make only the news section editable while keeping the current HTML classes and CSS. List the files you would change before editing anything.
 
-AD-EDIT5 is a lightweight, open-source hybrid CMS built with Perl CGI and developed by NorenzPRO in Japan.
+AD-EDIT5 has no built-in generative AI. You choose the tool and review and test its changes before deployment.
 
-It provides flexible content management while allowing developers to maintain control over their website's HTML and CSS.
+[Latest specifications](https://adedit.net/docs/) · [Documentation guide](./docs/README.md) · [AI workflow guide](https://adedit.net/ai-guide/)
 
-### AI-Assisted Development
+## News and development
 
-AD-EDIT5 provides publicly available technical documentation in Markdown format, designed to support AI-assisted development and customization.
+- [Official announcements](https://adedit.net/info/) — releases, security updates, and project news.
+- [NorenzPRO on Qiita](https://qiita.com/NorenzPRO) — tutorials, development stories, and examples of building sites with AI.
+- [@adedit on X](https://x.com/adedit) — short updates and links to new articles.
 
-Developers can provide these documents to AI coding assistants, such as ChatGPT, Codex, or Claude, and use natural-language instructions to guide website development, customization, and maintenance.
+## Repository and license
 
-The documentation helps AI tools understand the CMS architecture, specifications, and expected behavior.
+NorenzPRO uses this repository to publish documentation and release announcements. We do not handle support requests or bug reports through GitHub.
 
-Human review and testing remain essential.
+AD-EDIT5 is released under the [MIT License](./LICENSE). Bundled third-party components retain their respective licenses.
 
-**Documentation:** https://adedit.net/docs/
-
-**Download:** https://adedit.net/download/
-
-For a new installation, open the [latest GitHub release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) and download the `*.pack.zip` file under **Assets**. GitHub's **Source code (zip / tar.gz)** archives are snapshots of this repository, not installation packages.
-
-## Support / サポートについて
-
-このGitHubリポジトリは、AD-EDIT5の紹介・技術情報・リリース情報の公開専用です。
-
-GitHub上での質問・不具合報告・サポート対応は行っておりません。
-
-This repository is for documentation and release announcements only. Support and inquiries are not handled through GitHub.
-
-## License
-
-MIT License
-
-## Developer
-
-NorenzPRO Ltd. / 有限会社のれんずプロ
-
-Okinawa, Japan
+Developed by **NorenzPRO Ltd.** in Okinawa, Japan.
