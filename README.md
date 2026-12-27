@@ -6,6 +6,8 @@ AD-EDIT5 is a lightweight, open-source hybrid CMS built with Perl CGI. Keep your
 
 [Try the demo](https://adedit.net/demo/) · [Download](https://github.com/NorenzPRO/AD-EDIT5/releases/latest) · [Latest news](https://adedit.net/info/) · [Official website](https://adedit.net/)
 
+> Access to the official website is partially restricted from outside Japan. Some pages may be unavailable.
+>
 > The official website, [development blog on Qiita](https://qiita.com/NorenzPRO), and [@adedit on X](https://x.com/adedit) are primarily in Japanese. To read them in your language, open a page in your browser and choose **Translate** from the browser menu.
 
 ## Try the v5.2 admin interface
