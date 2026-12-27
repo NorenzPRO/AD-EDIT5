@@ -15,7 +15,8 @@ Updating an existing site and restoring a backup follow separate procedures. Use
 
 1. Open the [latest release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest). Under **Assets**, download the file ending in **`.pack.zip`**. For the tested version, use [v5.2.0](https://github.com/NorenzPRO/AD-EDIT5/releases/tag/v5.2.0). GitHub’s automatic **Source code** archives do not contain the installer.
 2. Extract the ZIP on your computer. Do **not** extract `adedit5.tar`. The installer will unpack it on the server.
-3. Using SFTP, transfer only `setup.cgi` and `adedit5.tar` into the same empty directory. Upload the two files side by side. Keep the enclosing folder, ZIP and documentation on your computer.
+3. Check the Perl path on the first line of `setup.cgi` against your host’s instructions. Change it only if your host requires a different path.
+4. Using SFTP, transfer only `setup.cgi` and `adedit5.tar` into the same empty directory. Upload the two files side by side. Keep the enclosing folder, ZIP and documentation on your computer.
 
 ## 3. Run the installer
 
@@ -33,26 +34,32 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 
 1. Under **設置URL(管理URL)**, check the admin host and installation path. Under **公開URL**, enter the public host and path, or leave the fields blank if both URLs are the same.
 2. Check **管理フォルダ名** (admin folder). The default is `cmsPanel`. If you choose a different name, use letters, digits, hyphens or underscores without slashes.
-3. Open the **local copy** of `setup.cgi` in a text editor. Find `セキュリティーキー` near the top. Copy the value assigned to `$pass` without the quotation marks and enter it in **セキュリティーキー** (setup security key) in the browser.
-4. Select **セットアップ開始** (Start setup) once. Wait for the completion page.
+3. If you plan to send email or resize images, check the paths under **sendmailのパス** and **convertのパス** against your host’s documentation.
 
-<img src="https://github.com/user-attachments/assets/0c0345d7-e74e-42d1-bbab-c4ad9aa9de5c" width="554" alt="Japanese installer with all three checks passing (HTML動作OK, CGI動作OK, READ動作OK), the empty security key field and the Start setup button">
+### Where do I find the setup security key?
 
-*Figure 1. All three checks in the green outline show 動作OK. Use the permission values your host specifies.*
+1. On your computer, open the same `setup.cgi` you uploaded in a text editor. You can read the key without editing the file.
+2. Find `$pass` on **line 19 in v5.2.0**. If the line number differs, search for `★セキュリティーキー` and look on the next line. Copy **only the text between the quotes** to the right of `$pass`. Leave out the quotes and the trailing semicolon.
+3. Return to your browser. Paste the key into **セキュリティーキー** (setup security key) near the bottom of the installer. This key is separate from the administrator password.
+4. Select **セットアップ開始** (Start setup) **once** and wait for the completion page.
+
+<img src="https://github.com/user-attachments/assets/14be65a5-43bc-40c3-b4db-a8600932fb55" width="554" alt="The installer shows HTML動作OK, CGI動作OK and READ動作OK. The local setup.cgi file shows $pass on line 19 with the value hidden. The empty セキュリティーキー field appears above セットアップ開始 (Start setup).">
+
+*Figure 1. Check all three OK messages, then copy the key from your own file into the highlighted field. The middle of the installer is omitted.*
 
 ## 4. Sign in and finish setup
 
 > [!WARNING]
 > **Change the default password immediately after your first sign-in.** The v5.2.0 credentials below are public. Anyone who can reach the admin panel can sign in while these defaults are active. Keep access restricted until you have changed the password and verified that the new one works.
 
-1. Select **管理画面へ進む** (Open the admin panel) on the completion page. Bookmark the actual sign-in URL. For the default folder at the site root, it ends in `/cmsPanel/index.cgi`. Your folder name may differ.
-2. Once installation has completed, remove both `setup.cgi` and `adedit5.tar` from the server using SFTP. Keep your local package.
+1. Select **管理画面へ進む** (Open the admin panel) on the completion page. Bookmark the actual sign-in URL. For example, if you installed at `https://example.com/` and kept the default folder name, open `https://example.com/cmsPanel/` to reach `/cmsPanel/index.cgi`. If you chose a different folder name, use it in the URL.
+2. **Immediately after setup, delete both `setup.cgi` and `adedit5.tar` from the installation directory on the server** using SFTP. The key shipped with the package is public. Keep your local copies on your computer.
 3. On the sign-in page, select **English** under **Language**. For a fresh installation of **v5.2.0**, enter the following defaults and select **Sign in**. The setup security key from step 3 is for the installer only.
 
    - **Username** — `adminuser`
    - **Password** — `password`
 
-4. Open **User settings**. Under **Registered users**, select **Edit user** for the initial administrator. Enter a new, unique password in **New password** and select **Save changes**. Store the new password securely. Sign out and sign back in with it before lifting any access restrictions.
+4. Open **User settings**. Under **Registered users**, select **Edit user** for the initial administrator. Enter a new, unique password in **New password** and select **Save changes**. Store the new password securely. Sign out and sign back in with it to verify access. Remove any unused administrator accounts before lifting access restrictions.
 
 ## 5. Save system settings and verify
 
