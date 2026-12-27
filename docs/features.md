@@ -158,7 +158,7 @@ During setup you can choose the admin folder name. You can also use separate pub
 AD-EDIT5 stores content in files, mainly tab-separated text (TSV). No database export is needed. Duplicating one folder is useful before a local change. To restore or move the whole site, take a full backup instead.
 
 1. In **System settings**, create a full `.tar` backup. Download it and keep a separate copy in a private location.
-2. Check the [server requirements](../README.md#install-or-update). On an empty destination, use a copy of the backup named `adedit5.tar` alongside the matching `setup.cgi`. Follow the [setup guide](https://adedit.net/setup/).
+2. Check the [server requirements](../README.md#install-or-update). On an empty destination, use a copy of the backup named `adedit5.tar` alongside the matching `setup.cgi`. Follow the [setup guide](./setup.md).
 3. Remove both installation files from the server. Check the hostnames, permissions, sign-in, links, images, both configured views and forms before switching traffic.
 
 For a v5 update, make a backup and follow the instructions for the [official updater](https://adedit.net/download/). Keep the archive until you have verified the updated site.
