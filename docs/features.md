@@ -20,7 +20,7 @@ Once signed in, use the switch beside **SiteCheck** to change between light and 
 
 ### Try the flower shop demo
 
-1. Open the [Hanabiyori admin login](https://hanabiyori.adedit.net/cmsPanel/), choose **English** and select **見学用にログイン** (Enter demo).
+1. Open the [Hanabiyori admin login](https://hanabiyori.adedit.net/cmsPanel/), choose **English** and select **Sign in as a visitor**.
 2. Open the [public site](https://hanabiyori.adedit.net/) in a second tab and choose **旬花** (Seasonal Flowers).
 3. Find the same flower in the admin interface. Compare its photo, short introduction and care instructions with the list and detail pages.
 
