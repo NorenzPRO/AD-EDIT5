@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/3856261c-a095-4f83-904e-7a7180750d7d" alt="AD-EDIT5" width="450" height="150">
+</p>
+
 # AD-EDIT5
 
 **English** · [日本語](./README-ja.md)
