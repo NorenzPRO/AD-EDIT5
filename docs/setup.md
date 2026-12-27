@@ -34,7 +34,7 @@ The installer is in Japanese. Check the three permission fields separately. Use 
 3. Open the **local copy** of `setup.cgi` in a text editor. Find `セキュリティーキー` near the top. Copy the value assigned to `$pass` without the quotation marks and enter it in **セキュリティーキー** (setup security key) in the browser.
 4. Select **セットアップ開始** (Start setup) once. Wait for the completion page.
 
-<img src="https://github.com/user-attachments/assets/2caa1003-82f2-4961-8670-9acdc3bd115a" width="384" alt="Japanese installer showing the directory, executable and log permission selectors above the empty security key field and Start setup button">
+<img src="https://github.com/user-attachments/assets/5c19ecea-6c89-4754-b835-d893d927408c" width="554" alt="Japanese installer showing the directory, executable and log permission selectors above the empty security key field and Start setup button">
 
 *Figure 1. Check all three permissions, then enter the setup security key.*
 
@@ -68,4 +68,4 @@ Under **Contents**, find **/info/** (お知らせ, News) and select **Edit**. Wh
 ## Troubleshooting
 
 - **The installer does not open.** Check the URL, CGI support, execute permission on `setup.cgi`, the Perl path on its first line and the required Perl modules. Ask your host to check the server error log if the problem persists.
-- **Sign-in works, but Edit or Settings returns HTTP 500.** In the v5.2.0 English sidebar, the section settings button is labeled **Config**. First complete [step 5](#5-save-system-settings-and-verify), wait for processing to finish and try again. If the error continues, ask your host to check the CGI error log and permissions for that directory. HTTP 500 can have other causes.
+- **Sign-in works, but Edit or Config returns HTTP 500.** First complete [step 5](#5-save-system-settings-and-verify), wait for processing to finish and try again. If the error continues, ask your host to check the CGI error log and permissions for that directory. HTTP 500 can have other causes.
