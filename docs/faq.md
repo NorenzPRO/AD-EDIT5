@@ -20,7 +20,7 @@ AD-EDIT5 is a lightweight CMS developed in Japan. A designer builds the site wit
 
 ### Is it only for flower shops?
 
-No. Hanabiyori is a fictional flower shop used to demonstrate what you can build.
+No. Hanabiyori is a fictional flower shop used to demonstrate what you can build. [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en).
 
 ### Can I try the admin panel before installing?
 
