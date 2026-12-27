@@ -36,7 +36,7 @@ Once the designer has prepared the fields and layout, staff can update an articl
 
 ### Where can I learn how to use it?
 
-Start with the [English feature guide](features.md) for a tour of the editors and administration tools. The [operations manual (Japanese PDF)](https://adedit.net/docs/file/ae5manual.pdf) gives step-by-step instructions. The [Ademi comic (Japanese)](https://adedit.net/ademiweb/) follows a website project from a designer’s perspective.
+Start with the [English feature guide](features.md) for a tour of the editors and administration tools. The [operations manual (Japanese PDF)](https://adedit.net/docs/file/ae5manual.pdf) gives step-by-step instructions. [Read Ademi’s manga in English](https://adedit.net/ademiweb/?lang=en) to follow a website project from a designer’s perspective.
 
 ### What does “hybrid CMS” mean here?
 
