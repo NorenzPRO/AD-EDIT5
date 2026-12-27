@@ -41,7 +41,7 @@ The [five site management tools](./docs/features.md#five-site-management-tools) 
 ## Install or update
 
 1. Check for Perl 5.8 or later, CGI execution, configurable file permissions and SSI. Email delivery uses `sendmail`. Image resizing uses ImageMagick’s `convert`.
-2. Under **Assets** in the [latest release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest), download the **`.pack.zip`** file. The automatic **Source code** archives do not include the installer.
+2. Under **Assets** in the [latest release](https://github.com/NorenzPRO/AD-EDIT5/releases/latest), download the **`.pack.zip`** file. The automatic **Source code** archives do not include the installer. GitHub Releases hosts only v5.x.0 installation packages; for the latest patch releases and updaters, visit the [official download page (Japanese)](https://adedit.net/download/).
 3. Unzip locally. Follow the [English setup guide](./docs/setup.md) to upload `setup.cgi` and `adedit5.tar`, set permissions and run the installer. [Japanese setup guide](https://adedit.net/setup/)
 4. Remove both setup files from the server. Change the initial admin password and save the system settings once before editing.
 
