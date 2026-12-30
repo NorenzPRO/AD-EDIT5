@@ -71,3 +71,5 @@ The official site, development blog and social posts are primarily in Japanese. 
 The core is available under the [MIT License](./LICENSE), including commercial use and OEM distribution. Bundled third-party components retain their own licenses.
 
 **NorenzPRO Ltd.** publishes releases and documentation here. We do not handle support requests or bug reports through GitHub.
+
+⭐ Whether you enjoyed the CMS or the manga, we'd be happy to receive your star!
