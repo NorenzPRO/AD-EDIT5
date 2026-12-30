@@ -12,6 +12,14 @@ AD-EDIT5 is a lightweight, open-source **hybrid CMS** from Okinawa, Japan. It ru
 
 > Access to the official website is partially restricted from outside Japan. Some pages may be unavailable. The [feature guide](./docs/features.md) includes screenshots hosted on GitHub.
 
+## Project History
+
+AD-EDIT began in Okinawa, Japan, in May 2006 as a CMS built for individual client sites. The [first public release](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5) was AD-EDIT2 in June 2008.
+
+- **2010:** Japanese hosting provider CPI [offered AD-EDIT2 with an installer](https://www.cpi.ad.jp/archives/pdf/press/press_101004.pdf) on its shared hosting plan. That October, NorenzPRO worked with JPCERT/CC and [provided a fix](https://www.jpcert.or.jp/wr/2010/wr103901.html) for a cross-site scripting vulnerability in AD-EDIT2 v3.0.8 and earlier ([JVN#69191943 / CVE-2010-2367](https://jvn.jp/en/jp/JVN69191943/index.html)).
+- **2017:** NorenzPRO released [v4.3.5](https://ver4.adedit.net/download/index.cgi?pg=0030) on April 24. Development then went on hiatus. Earlier releases were distributed on [SourceForge.JP](https://ftp.iij.ad.jp/pub/sourceforge.jp/ad-edit2/), later renamed OSDN. OSDN announced its closure in 2025.
+- **2026:** NorenzPRO redesigned the CMS as AD-EDIT5 and opened this repository in November. In December, when v5.2 added a five-language admin interface, the repository became the project's English-language hub for technical guides, the official manual and the manga.
+
 ## Official manual and manga
 
 | Operations manual | Ademi’s manga |
