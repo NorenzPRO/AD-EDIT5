@@ -14,11 +14,14 @@ AD-EDIT5は、沖縄で生まれたオープンソースの**国産軽量ハイ�
 
 ## 開発の沿革
 
-AD-EDITの原型は、2006年5月に沖縄で、制作を受託したサイトのために開発したCMSです。2008年6月に「AD-EDIT2」として[初めて一般公開しました](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5)。
+このGitHubリポジトリを開設したのは2026年11月ですが、AD-EDITの原型は2006年5月に沖縄で生まれたWeb編集ツールです。シリーズは2026年に誕生から20年を迎えました。
 
-- **2010年：** レンタルサーバー事業者CPIが、共用サーバーで[AD-EDIT2をインストーラー付きで提供](https://www.cpi.ad.jp/archives/pdf/press/press_101004.pdf)。同年10月、のれんずプロはJPCERT/CCとの調整を経て、AD-EDIT2 v3.0.8以前のクロスサイトスクリプティング脆弱性（[JVN#69191943 / CVE-2010-2367](https://jvn.jp/jp/JVN69191943/)）の[修正版を提供しました](https://www.jpcert.or.jp/wr/2010/wr103901.html)。
-- **2017年：** 4月24日に旧シリーズの[v4.3.5](https://ver4.adedit.net/download/index.cgi?pg=0030)を公開し、その後は開発を休止しました。旧版の配布先の一つだった[SourceForge.JP](https://ftp.iij.ad.jp/pub/sourceforge.jp/ad-edit2/)は、のちにOSDNへ改称し、2025年にサービス終了を発表しました。
-- **2026年：** のれんずプロが「AD-EDIT5」として再設計し、11月にこのリポジトリを開設しました。12月にはv5.2の管理画面5言語対応に合わせ、技術ガイド・公式マニュアル・解説マンガを英語で読める情報拠点として整備しました。
+- **2006～2009年：** 2006年8月28日に初代公式サイトを開設。個別のWeb制作で約2年間かけて機能を汎用化し、2008年6月に[AD-EDIT2をOSSとして一般公開](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5)しました。2009年9月にはSourceForge.JPでも配布していました。
+- **2010年：** 10月4日にCPIが[AD-EDIT2をインストーラー付きで提供開始](https://www.cpi.ad.jp/archives/pdf/press/press_101004.pdf)。10月5日にはAD-EDIT2 v3.0.8以前のクロスサイトスクリプティング脆弱性が公表されました。のれんずプロはJPCERT/CCと調整し、[修正版を提供](https://www.jpcert.or.jp/wr/2010/wr103901.html)しました（[JVN#69191943](https://jvn.jp/jp/JVN69191943/)／[CVE-2010-2367](https://www.cve.org/CVERecord?id=CVE-2010-2367)）。
+- **2015～2025年：** 2015年にSourceForge.JPが[OSDNへ改称](https://www.atpress.ne.jp/news/59991)。2017年4月24日にのれんずプロが旧シリーズの[v4.3.5](https://ver4.adedit.net/download/index.cgi?pg=0030)を公開し、その後は開発休眠期に入りました。旧配布先のOSDNは受け入れ先を募ったのち、2025年に[3月31日でのサービス終了を発表](https://www.itmedia.co.jp/news/article/2503/17/1250317113/)しました。
+- **2026年：** のれんずプロがAD-EDIT5として再設計しました。12月にはv5.2で管理画面が5言語とダークモードに対応し、このリポジトリを技術ガイド・公式マニュアル・解説マンガの英語情報拠点として整備しました。
+
+[IIJミラー](https://ftp.iij.ad.jp/pub/sourceforge.jp/ad-edit2/)に残っているのは旧版の配布パッケージです。一方、[Wayback Machine](https://web.archive.org/web/20071210025441/http://adedit.norenz.net/)では2007年12月に保存された初代公式サイトを閲覧できます。
 
 ## 公式マニュアルと解説マンガ
 

@@ -14,11 +14,14 @@ AD-EDIT5 is a lightweight, open-source **hybrid CMS** from Okinawa, Japan. It ru
 
 ## Project History
 
-AD-EDIT began in Okinawa, Japan, in May 2006 as a CMS built for individual client sites. The [first public release](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5) was AD-EDIT2 in June 2008.
+This GitHub repository opened in November 2026. AD-EDIT itself dates to May 2006, when NorenzPRO built a web editing tool in Okinawa, Japan. The series turned 20 in 2026.
 
-- **2010:** Japanese hosting provider CPI [offered AD-EDIT2 with an installer](https://www.cpi.ad.jp/archives/pdf/press/press_101004.pdf) on its shared hosting plan. That October, NorenzPRO worked with JPCERT/CC and [provided a fix](https://www.jpcert.or.jp/wr/2010/wr103901.html) for a cross-site scripting vulnerability in AD-EDIT2 v3.0.8 and earlier ([JVN#69191943 / CVE-2010-2367](https://jvn.jp/en/jp/JVN69191943/index.html)).
-- **2017:** NorenzPRO released [v4.3.5](https://ver4.adedit.net/download/index.cgi?pg=0030) on April 24. Development then went on hiatus. Earlier releases were distributed on [SourceForge.JP](https://ftp.iij.ad.jp/pub/sourceforge.jp/ad-edit2/), later renamed OSDN. OSDN announced its closure in 2025.
-- **2026:** NorenzPRO redesigned the CMS as AD-EDIT5 and opened this repository in November. In December, when v5.2 added a five-language admin interface, the repository became the project's English-language hub for technical guides, the official manual and the manga.
+- **2006–2009:** The first official website opened on August 28, 2006. After about two years of work on individual sites, NorenzPRO [released AD-EDIT2 as open source](https://qiita.com/NorenzPRO/items/19c1893624a62d51bff5) in June 2008. By September 2009 it was available on SourceForge.JP.
+- **2010:** On October 4, hosting provider CPI [began offering AD-EDIT2 with an installer](https://www.cpi.ad.jp/archives/pdf/press/press_101004.pdf). On October 5, JVN published an advisory about cross-site scripting in AD-EDIT2 v3.0.8 and earlier. NorenzPRO coordinated with JPCERT/CC and [provided a fix](https://www.jpcert.or.jp/wr/2010/wr103901.html) ([JVN#69191943](https://jvn.jp/en/jp/JVN69191943/index.html); [CVE-2010-2367](https://www.cve.org/CVERecord?id=CVE-2010-2367)).
+- **2015–2025:** SourceForge.JP [became OSDN](https://www.atpress.ne.jp/news/59991) in 2015. NorenzPRO released [v4.3.5](https://ver4.adedit.net/download/index.cgi?pg=0030) on April 24, 2017; development then went on hiatus. In 2025, after efforts to find a successor operator, OSDN [announced that its service would close on March 31](https://www.itmedia.co.jp/news/article/2503/17/1250317113/).
+- **2026:** NorenzPRO redesigned the CMS as AD-EDIT5. In December, v5.2 introduced five admin languages and dark mode; this repository became an English-language hub for the guides, manual and manga.
+
+The [IIJ mirror](https://ftp.iij.ad.jp/pub/sourceforge.jp/ad-edit2/) lists historical release packages; the [Wayback Machine](https://web.archive.org/web/20071210025441/http://adedit.norenz.net/) preserves the original website as captured in December 2007.
 
 ## Official manual and manga
 
