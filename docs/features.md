@@ -6,9 +6,9 @@
 
 ## Admin interface
 
-Choose a section in the left menu. Use **Edit** for day-to-day updates and **Settings** to change how that section works. The site administrator can assign those permissions separately. These screenshots from the [official feature guide](https://adedit.net/functions/) show the Japanese interface.
+Choose a section in the left menu. Use **Edit** for day-to-day updates and **Settings** to change how that section works. The site administrator can assign those permissions separately. The dashboard below is shown in English in dark mode. The other screenshots from the [official feature guide](https://adedit.net/functions/) show the Japanese interface.
 
-![Admin dashboard with the section menu on the left and the workspace on the right](https://github.com/user-attachments/assets/40cb1654-6fde-4b8d-afc9-fb76bb98d5a9)
+![English admin dashboard in dark mode, with the section menu on the left and the setup guide on the right](./admin-dashboard-en-dark.png)
 
 At sign-in, choose English, Japanese, Simplified Chinese, Traditional Chinese, or Korean under **Language**. This changes the controls. Your articles, field names and site navigation keep the wording you entered.
 
