@@ -60,7 +60,7 @@ Already running v5? [Back up the site](./docs/features.md#backups-and-migration)
 
 Start with the [technical documentation](./docs/README.md). Each release package includes matching Markdown specifications in `docs/`. Use them with ChatGPT/Codex or Claude Code to adapt a skin or check the result in a browser. You choose the AI tool and review the changes before publishing.
 
-[Example prompt](./docs/features.md#ai-assistance) · [Latest specifications](https://adedit.net/docs/) · [AI workflow guide](https://adedit.net/ai-guide/)
+[Example prompt](./docs/features.md#ai-assistance) · [Latest specifications](https://adedit.net/docs/) · [AI workflow guide](./docs/ai-guide.md)
 
 ## News and development
 
