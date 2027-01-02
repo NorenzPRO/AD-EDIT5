@@ -40,7 +40,7 @@ For example, if your local site is in `site/`, try this prompt:
 
 > Read `docs/ProjectMainGuide.md` and the page editor and skin specifications for AD-EDIT5 v5.2.0. Inspect `site/` and propose how to make only the homepage news section editable. Keep the current HTML classes and CSS. List the files you would change and how to test the result. Wait for approval before editing.
 
-[AI workflow guide](https://adedit.net/ai-guide/)
+[AI workflow guide](./ai-guide.md) · [v5.2 specification index](../reference-translations/v5.2/README.md)
 
 ---
 
